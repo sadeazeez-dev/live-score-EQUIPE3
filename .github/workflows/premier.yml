@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 name:premier workflow
 on:
 Jobs:
@@ -9,3 +10,16 @@ Jobs:
       - run: echo "Bonjour depuis github!"
       - name: Dernier commit
       - run: git log --oneline -1
+=======
+name: Premier workflow
+on: push
+jobs:
+  bonjour:
+    runs-on: ubuntu-latest
+    steps:
+     - uses: actions/checkout@v6
+     - name: Dire bonjour
+       run: echo "Bonjour depuis GitHub"
+     - name: Dernier commit
+       run: git log --oneline -1
+>>>>>>> d0696ff6fe8b35b697926450aaa68233348fe558

@@ -2,10 +2,10 @@ name:premier workflow
 on:
 Jobs:
   bonjour:
-    runs-on:unbuntu-latest
+runs-on: unbuntu-latest
     steps:
       - uses: actions/checkout@v6
       - name: Dire bonjour
       - run: echo "Bonjour depuis github!"
-      - name:Dernier commit
+      - name: Dernier commit
       - run: git log --oneline -1

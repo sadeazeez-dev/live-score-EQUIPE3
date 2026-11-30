@@ -2,7 +2,7 @@ name: Premier workflow
 on: push
 jobs:
   bonjour:
-runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
      - uses: actions/checkout@v6
      - name: Dire bonjour

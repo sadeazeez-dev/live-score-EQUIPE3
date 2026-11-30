@@ -2,7 +2,7 @@ name:premier workflow
 on:
 Jobs:
   bonjour:
-runs-on: unbuntu-latest
+    runs-on: unbuntu-latest
     steps:
       - uses: actions/checkout@v6
       - name: Dire bonjour
